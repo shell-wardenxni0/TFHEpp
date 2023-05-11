@@ -1,8 +1,5 @@
 #include "trgsw.hpp"
 
-#include <limits>
-#include <type_traits>
-
 namespace TFHEpp {
 #define INST(P)                                                       \
     template void Decomposition<P>(                         \
