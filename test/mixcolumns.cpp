@@ -82,4 +82,5 @@ int main()
                 assert(state[j][k] == byte);
             }
     }
+  std::cout << "PASS" << std::endl;
 }
